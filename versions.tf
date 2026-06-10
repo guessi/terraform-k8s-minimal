@@ -6,7 +6,7 @@ terraform {
   required_providers {
     # https://registry.terraform.io/providers/hashicorp/kubernetes/latest
     kubernetes = {
-      version = "~> 3.1"
+      version = "~> 3.2"
     }
   }
 }
